@@ -4,7 +4,7 @@
 
 - <b>Azure / Cloud Projects</b>
   - [Creating a Live SOC / Honeypot in Azure](https://github.com/Sauced-D99/azure-honeypot-auth-analysis)
-  (https://github.com/Sauced-D99/STIG-Remediations)
+  https://github.com/Sauced-D99/STIG-Remediations
   
 
 
