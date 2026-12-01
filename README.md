@@ -4,8 +4,8 @@
 
 - <b>Azure / Cloud Projects</b>
   - [Creating a Live SOC / Honeypot in Azure](https://github.com/Sauced-D99/azure-honeypot-auth-analysis)
-  https://github.com/Sauced-D99/STIG-Remediations
-  
+  - <b>Vulnerability Management / Hardening</b>
+  - [Windows 11 STIG Remediations with PowerShell](https://github.com/Sauced-D99/STIG-Remediations)
 
 
 <h2> 🤳 My Links:</h2>
