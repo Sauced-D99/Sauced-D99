@@ -10,8 +10,6 @@
 
 <h2> 🤳 My Links:</h2>
 
-
 [<img align="left" alt="darius-f | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-
 
 [linkedin]: https://www.linkedin.com/in/darius-f-3a18a8221/
