@@ -3,7 +3,7 @@
 <h2>👨‍💻 My Projects:</h2>
 
 - <b>Azure / Cloud Projects</b>
-  - [Creating a Live SOC / Honeynet in Azure](https://github.com/Sauced-D99/Honey-Net)
+  - [Creating a Live SOC / Honeynet in Azure](https://github.com/Sauced-D99/azure-honeypot-auth-analysis)
 
 
 <h2> 🤳 My Links:</h2>
