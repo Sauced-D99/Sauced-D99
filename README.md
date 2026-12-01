@@ -3,7 +3,9 @@
 <h2>👨‍💻 My Projects:</h2>
 
 - <b>Azure / Cloud Projects</b>
-  - [Creating a Live SOC / Honeynet in Azure](https://github.com/Sauced-D99/azure-honeypot-auth-analysis)
+  - [Creating a Live SOC / Honeypot in Azure](https://github.com/Sauced-D99/azure-honeypot-auth-analysis)
+  (https://github.com/Sauced-D99/STIG-Remediations)
+  
 
 
 <h2> 🤳 My Links:</h2>
