@@ -1,7 +1,8 @@
 # Darius Fields
 
 **Junior SOC Analyst** focused on threat hunting, detection and incident response in **Microsoft Sentinel**.
-Based in Passaic, NJ · Open to SOC Analyst (Tier 1) roles
+
+Open to SOC Analyst (Tier 1) roles
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Darius%20Fields-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darius-f-3a18a8221)
 
@@ -11,21 +12,24 @@ Based in Passaic, NJ · Open to SOC Analyst (Tier 1) roles
 
 ### Threat Hunt: Operation SILKLOOM
 **[threat-hunt-operation-silkloom](https://github.com/Sauced-D99/threat-hunt-operation-silkloom)**
+
 Investigated a multi-stage intrusion across two Linux hosts and Azure Storage using KQL in Microsoft Sentinel. Traced the attack from a Flowise account takeover and remote code execution, through privilege escalation, persistence, lateral movement and C2 tunnelling, to exfiltration of client data from cloud storage. Separated attacker activity from baseline noise and delivered a full report with a timeline, IOCs, MITRE ATT&CK mapping and remediation plan.
 `Sentinel` `KQL` `Sysmon for Linux` `Azure Storage logs` `PostgreSQL logs` `MITRE ATT&CK`
 
 ### Azure Honeypot: Authentication Attack Analysis
 **[azure-honeypot-auth-analysis](https://github.com/Sauced-D99/azure-honeypot-auth-analysis)**
-Exposed Windows and MySQL honeypots on Azure and analysed inbound authentication attacks with Defender and Sentinel. Built a KQL workbook, documented the threat findings and mapped them to MITRE ATT&CK.
+
+Exposed Windows and MySQL honeypots on Azure and analyzed inbound authentication attacks with Defender and Sentinel. Built a KQL workbook, documented the threat findings and mapped them to MITRE ATT&CK.
 `Azure` `Defender for Cloud` `Sentinel` `KQL` `Workbooks`
 
 ### Windows 11 STIG Remediation
 **[STIG-Remediations](https://github.com/Sauced-D99/STIG-Remediations)**
+
 Remediated Windows 11 DISA STIG failures found by a Tenable scan, one control at a time, with documented PowerShell scripts and before/after scan evidence.
 `PowerShell` `Tenable` `DISA STIG` `Hardening`
 
 ### Other Work
-- **Network traffic analysis (Wireshark):** analysed packet captures to find DNS tunnelling and anomalous outbound traffic, and tied the indicators to known attack techniques.
+- **Network traffic analysis (Wireshark):** analyzed packet captures to find DNS tunneling and anomalous outbound traffic, and tied the indicators to known attack techniques.
 
 ---
 
